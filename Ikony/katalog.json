@@ -1,0 +1,347 @@
+{
+  "Katalog i pliki": [
+    [
+      "library",
+      "Biblioteka",
+      "#60E4C0"
+    ],
+    [
+      "folder",
+      "Folder",
+      "#60E4C0"
+    ],
+    [
+      "add",
+      "Dodaj folder",
+      "#60E4C0"
+    ],
+    [
+      "file",
+      "Dodaj pliki",
+      "#BDD0E2"
+    ],
+    [
+      "disk",
+      "Dysk",
+      "#BDD0E2"
+    ],
+    [
+      "offline",
+      "Dysk offline",
+      "#BDD0E2"
+    ],
+    [
+      "video",
+      "Film",
+      "#8FBEFF"
+    ],
+    [
+      "image",
+      "Zdjęcie",
+      "#60E4C0"
+    ],
+    [
+      "audio",
+      "Dźwięk z pliku",
+      "#C7A9FF"
+    ],
+    [
+      "subtitles",
+      "Napisy",
+      "#C7A9FF"
+    ],
+    [
+      "other",
+      "Plik pomocniczy",
+      "#C7A9FF"
+    ],
+    [
+      "scan",
+      "Ostatni skan",
+      "#8FBEFF"
+    ],
+    [
+      "camera",
+      "Zdjęcia z filmów",
+      "#60E4C0"
+    ]
+  ],
+  "Selekcja": [
+    [
+      "blank",
+      "Bez decyzji",
+      "#BDD0E2"
+    ],
+    [
+      "check",
+      "Zachowaj",
+      "#63DEB5"
+    ],
+    [
+      "clock",
+      "Do oceny",
+      "#F5C779"
+    ],
+    [
+      "reject",
+      "Oznacz do usunięcia",
+      "#FF939E"
+    ],
+    [
+      "clip",
+      "Gotowy skrót",
+      "#8FBEFF"
+    ],
+    [
+      "edited",
+      "Edytowany skrót",
+      "#C7A9FF"
+    ],
+    [
+      "later",
+      "Wymaga uwagi",
+      "#F5C779"
+    ],
+    [
+      "clear",
+      "Cofnij ocenę",
+      "#BDD0E2"
+    ],
+    [
+      "original",
+      "Kopiuj oryginał",
+      "#60E4C0"
+    ]
+  ],
+  "Odtwarzacz": [
+    [
+      "prev",
+      "Poprzedni",
+      "#F6FAFF"
+    ],
+    [
+      "back10",
+      "Cofnij o 10 s",
+      "#F6FAFF"
+    ],
+    [
+      "play",
+      "Odtwórz",
+      "#60E4C0"
+    ],
+    [
+      "pause",
+      "Pauza",
+      "#60E4C0"
+    ],
+    [
+      "forward10",
+      "Dalej o 10 s",
+      "#F6FAFF"
+    ],
+    [
+      "next",
+      "Następny",
+      "#F6FAFF"
+    ],
+    [
+      "sound",
+      "Dźwięk",
+      "#BDD0E2"
+    ],
+    [
+      "mute",
+      "Wyciszenie",
+      "#BDD0E2"
+    ],
+    [
+      "speed",
+      "Prędkość",
+      "#BDD0E2"
+    ],
+    [
+      "auto",
+      "Autoodtwarzanie",
+      "#60E4C0"
+    ],
+    [
+      "full",
+      "Pełny ekran",
+      "#F6FAFF"
+    ],
+    [
+      "exit",
+      "Wróć do okna",
+      "#F6FAFF"
+    ],
+    [
+      "stop",
+      "Zatrzymaj",
+      "#BDD0E2"
+    ],
+    [
+      "restoreall",
+      "Przywróć cały dźwięk",
+      "#64E0BC"
+    ]
+  ],
+  "Montaż i zapis": [
+    [
+      "cut",
+      "Utwórz skróty",
+      "#60E4C0"
+    ],
+    [
+      "edit",
+      "Edytuj ujęcia",
+      "#C7A9FF"
+    ],
+    [
+      "start",
+      "Początek",
+      "#60E4C0"
+    ],
+    [
+      "end",
+      "Koniec",
+      "#60E4C0"
+    ],
+    [
+      "undo",
+      "Cofnij",
+      "#BDD0E2"
+    ],
+    [
+      "trash",
+      "Usuń ujęcie",
+      "#FF939E"
+    ],
+    [
+      "compare",
+      "Porównaj",
+      "#BDD0E2"
+    ],
+    [
+      "merge",
+      "Połącz w MP4",
+      "#60E4C0"
+    ],
+    [
+      "save",
+      "Zapisz skrót",
+      "#60E4C0"
+    ],
+    [
+      "copy",
+      "Pełna kopia",
+      "#BDD0E2"
+    ],
+    [
+      "source",
+      "Pokaż źródło",
+      "#8FBEFF"
+    ],
+    [
+      "output",
+      "Pokaż wynik",
+      "#60E4C0"
+    ]
+  ],
+  "Narzędzia": [
+    [
+      "open",
+      "Otwórz poza programem",
+      "#BDD0E2"
+    ],
+    [
+      "info",
+      "Informacje o pliku",
+      "#BDD0E2"
+    ],
+    [
+      "guide",
+      "Legenda i pomoc",
+      "#60E4C0"
+    ],
+    [
+      "settings",
+      "Ustawienia",
+      "#BDD0E2"
+    ],
+    [
+      "more",
+      "Więcej opcji",
+      "#BDD0E2"
+    ],
+    [
+      "find",
+      "Szukaj",
+      "#BDD0E2"
+    ],
+    [
+      "refresh",
+      "Odśwież",
+      "#BDD0E2"
+    ],
+    [
+      "history",
+      "Historia",
+      "#BDD0E2"
+    ],
+    [
+      "report",
+      "Raport CSV",
+      "#BDD0E2"
+    ],
+    [
+      "verify",
+      "Sprawdź archiwum",
+      "#63DEB5"
+    ],
+    [
+      "archive",
+      "Archiwum",
+      "#60E4C0"
+    ],
+    [
+      "reset",
+      "Reset indeksu",
+      "#FF939E"
+    ],
+    [
+      "side",
+      "Pokaż katalog",
+      "#BDD0E2"
+    ],
+    [
+      "view",
+      "Pokaż podgląd",
+      "#BDD0E2"
+    ],
+    [
+      "left",
+      "W lewo",
+      "#BDD0E2"
+    ],
+    [
+      "right",
+      "W prawo",
+      "#BDD0E2"
+    ],
+    [
+      "down",
+      "Rozwiń",
+      "#BDD0E2"
+    ],
+    [
+      "cross",
+      "Zamknij",
+      "#BDD0E2"
+    ],
+    [
+      "up",
+      "Rosnąco",
+      "#BDD0E2"
+    ]
+  ]
+}

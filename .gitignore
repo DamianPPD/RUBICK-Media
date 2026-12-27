@@ -1,0 +1,15 @@
+/runtime/
+/exiftool/
+/dist/
+/.setup-*/
+__pycache__/
+*.pyc
+.venv/
+_SYSTEM/
+*.db*
+*.sqlite*
+*.log
+*.part
+.env
+Thumbs.db
+.DS_Store

@@ -1,0 +1,16 @@
+name: Pomysł / Feature request
+description: Zaproponuj zmianę. / Suggest an improvement.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Co chcesz osiągnąć? / What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Jak miałoby to działać? / How should it work?
+    validations:
+      required: true

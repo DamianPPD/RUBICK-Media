@@ -1,0 +1,281 @@
+﻿RUBICK Media 2.0.0    /    Windows 11 x64    /    Praca lokalna
+
+START
+
+Zamknij poprzednią wersję. Rozpakuj cały ZIP do osobnego folderu i uruchom
+START.cmd. Przy pierwszym starcie potwierdź pobranie składników klawiszem Y.
+Potrzebujesz internetu i około 1 GB wolnego miejsca. Po instalacji program
+działa lokalnie. Odnośniki GitHub w pomocy otwierają domyślną przeglądarkę.
+Nie rozpakowuj programu do folderu z filmami lub do archiwum.
+Program spróbuje otworzyć ostatnie archiwum. Możesz wskazać dotychczasowe
+archiwum ręcznie, bez resetu i ponownego skanowania. Wybierz folder nadrzędny
+dla _SYSTEM. Przy pierwszym uruchomieniu wybierz pusty folder docelowy.
+Ścieżka archiwum jest w %LOCALAPPDATA%\RUBICK Media\ostatnie.json.
+
+RUBICK MEDIA 2.0.0    /    SZYBKI START
+
+1. Przeciągnij folder lub użyj przycisków „Dodaj folder” i „Dodaj pliki”.
+   Obejrzyj materiał i wybierz „Zachowaj”,
+   „Do oceny” albo „Do usunięcia”. Ostatnia opcja tylko oznacza plik.
+2. „Zachowaj” wybiera film do skrócenia. W sekcji „Zapis materiału”
+   możesz dodatkowo zaznaczyć „Zachowaj również oryginał”. Zmiana
+   decyzji na „Do oceny” lub „Do usunięcia” anuluje oczekujące zlecenia.
+   Wyniki zapisane wcześniej pozostaną na dysku.
+3. Rozwiń „Pliki i lokalizacja”. Kliknij ołówek przy skrócie albo przy
+   planowanej pełnej kopii, aby zmienić nazwę i folder. Ścieżka kopii
+   pojawia się po zaznaczeniu opcji „Zachowaj również oryginał”.
+   Ołówek przy skrócie działa też przed utworzeniem pierwszego pliku.
+   F2 otwiera ustawienia pojedynczego skrótu. Po wpisaniu własnej nazwy
+   zmiana tytułu nie nadpisze jej. Strzałka przywraca nazwę automatyczną.
+   Rozszerzenie dopisuje program. Zmiana folderu istniejącego skrótu
+   tworzy sprawdzoną kopię i zachowuje poprzedni plik. Zmiana nazwy
+   w tym samym folderze zmienia nazwę istniejącego skrótu.
+   Osobna opcja nazwy folderu dnia dotyczy całej zawartości folderu
+   wynikowego, również plików dodanych ręcznie. Data zostaje na początku.
+4. „Automatyczne skróty…” obejmują zachowane filmy w bieżącym widoku
+   lub jeden bieżący film. Przy aktywnym filtrze sprawdź liczbę wyników.
+   Gdy do zapisania są tylko pełne kopie, przycisk zmienia nazwę.
+   Przed zatwierdzeniem zobaczysz plan i powody pominięcia nagrań.
+5. „Gotowe skróty” pozwalają wybrać pliki do połączenia. Zaznacz je
+   w pierwszej kolumnie, otwórz okno łączenia i sprawdź długości, daty,
+   tytuł i pełną ścieżkę. Podgląd odtwarza kolejno pliki przed eksportem.
+6. W menu ⋮ wybierz „Podsumowanie sesji”. Liczniki dotyczą pracy od
+   otwarcia archiwum lub resetu. Porównanie rozmiarów dotyczy filmów.
+   Każde źródło jest liczone raz, nawet jeśli powstało kilka wyników.
+   Różnica rozmiarów nie oznacza zwolnienia miejsca na dysku.
+   Zamknięcie sesji zeruje liczniki. Indeks i zapisane oceny pozostają.
+
+KATALOG I PODGLĄD
+
+• „Twoja selekcja” pokazuje postęp dla całego archiwum. Liczy raz każdy
+  film i każde zdjęcie z decyzją, także „Do oceny”. Pomija pliki pomocnicze.
+• Aby powiększyć miniatury, w ustawieniach zaznacz „Większe miniatury
+  w tabeli” i kliknij „Zapisz”. Domyślnie wiersze są kompaktowe.
+• Niebieskie pole pełnej kopii możesz zaznaczyć klikając cały wiersz.
+  Przy nazwie filmu niebieska ikona oznacza kopię zaplanowaną, miętowa
+  oznacza kopię sprawdzoną. Gdy kopia wymaga uwagi, sprawdź komunikat.
+• W sekcji „Pliki i lokalizacja” rozwiń „Pliki pomocnicze”, aby zobaczyć
+  pliki LRV i THM powiązane z nagraniem. Najedź na ikonę, aby zobaczyć
+  opis czynności i pełną ścieżkę.
+
+ZDJĘCIA Z FILMÓW
+
+• Naciśnij S lub kliknij aparat obok pełnego ekranu. W edytorze aparat
+  jest obok czasu filmu. Zdjęcie zapisze się także podczas odtwarzania.
+  Przecinek i kropka zatrzymują film i przesuwają go o jedną klatkę.
+• Domyślnie program zapisuje JPG z jakością 95%. W ustawieniach na karcie
+  „Zdjęcia z filmów” możesz wybrać jakość JPG albo bezstratny format PNG.
+  Zdjęcie zawiera obraz klatki w rozdzielczości odtwarzanego filmu.
+• Ścieżka w archiwum to Wyprawa / Dzień / Zdjęcia z filmów.
+  Dla nagrania bez daty program wybiera „Do sprawdzenia”. Przy zajętej
+  nazwie dodaje kolejny numer. Zapis klatki nie zmienia oceny filmu.
+• Rozwiń „Foldery wynikowe” i kliknij „Zdjęcia z filmów”. Wyszukuj po
+  nazwie, dacie lub filmie. Ołówek lub F2 pozwala zmienić nazwę i folder
+  wybranego zdjęcia po zapisie. Rozszerzenie dopisuje program.
+• „Wróć do klatki w filmie” otwiera moment w nagraniu źródłowym, także
+  dla zdjęcia ze skrótu. Wymaga dostępu do źródła albo pełnej kopii.
+  Po przeniesieniu zdjęcia poza programem ścieżka w galerii może wygasnąć.
+
+GŁOŚNOŚĆ I EDYCJA DŹWIĘKU
+
+• Suwak 0–100% obok głośnika steruje odsłuchem. Poziom jest zapamiętany
+  na komputerze i wspólny dla podglądu, pełnego ekranu oraz edytora.
+  Wyciszenie głośnika nie wycisza eksportu.
+• Aby wyciszyć rozmowę w zapisywanym skrócie, przeciągnij po fali dźwięku.
+  Czerwony zakres możesz przesunąć i zmienić jego długość niezależnie od
+  obrazu. Dwuklik przywraca dźwięk. Dla całego obrazu z wyciszoną rozmową
+  wybierz „Zaznacz cały film” i zaznacz ciszę na fali.
+• Przy wyciszeniu program koduje ponownie tylko AAC mono lub stereo i dodaje
+  po ok. 35 ms ciszy z obu stron. Sprawdź gotowy plik przed udostępnieniem.
+  Poprzednie wersje i oryginały wciąż zawierają oryginalny dźwięk.
+• „Odtwórz wybrane” zmienia się w „Zatrzymaj”. Pauza zachowuje pozycję,
+  zatrzymanie wraca na początek wyboru. Kółko przybliża oś czasu.
+
+POMOC I STEROWANIE
+
+• F1 lub „?” otwiera legendę, skróty klawiaturowe, instrukcję
+  i zakładkę „O programie”. Plik Ikony\Katalog.html otworzysz też bez programu.
+• Czerwony krzyżyk oznacza plik do usunięcia. Plik zostaje na dysku.
+  Kosz w edytorze usuwa wybrane ujęcie z montażu. Ctrl+Z cofa tę zmianę.
+• Na obrazie znajdziesz odtwarzanie, pauzę i przewijanie o 10 sekund.
+  Pełny ekran włączysz przyciskiem obok głośnika. Dane nagrania są
+  w rozwijanej sekcji „Informacje o pliku”.
+• Kliknij ikonę ustawień obok pomocy, aby zmienić ustawienia odtwarzacza.
+  Domyślnie wybór pliku nie uruchamia filmu, a po zakończeniu skrótu
+  odtwarzacz zatrzymuje się. Obie opcje możesz włączyć osobno.
+• Aby ustawić logo na pulpicie, utwórz skrót do START.cmd. We właściwościach
+  skrótu kliknij „Zmień ikonę” i wskaż RUBICK-Media.ico z folderu programu.
+
+PRACA Z PROGRAMEM
+
+OCENA I PRZEGLĄDANIE
+
+• Sekcje po lewej można zwijać. Ikony po obu stronach nagłówka tabeli
+  ukrywają katalog i podgląd. Szerokości paneli zmienisz, przeciągając granice.
+• Pod nazwą pliku widzisz typ (np. Film · MP4 lub Zdjęcie · JPG) i miejsce
+  pochodzenia. Najedź na wiersz, aby zobaczyć pełną ścieżkę. Przycisk ⋮ lub
+  prawy przycisk myszy otwiera menu pliku. Menu ⋮ przy folderze pozwala
+  zmienić nazwę wyprawy i ponownie przeskanować folder.
+• Kolor niebieski oznacza skrót automatyczny, a fioletowy ręcznie edytowany.
+  Twoja własna decyzja ma pierwszeństwo przy kolorowaniu wiersza. Stan skrótu
+  pozostaje w tabeli. Dla zdjęć wyświetlana jest informacja o kopii.
+• Klawisz 1 oznacza plik na zielono (zachowaj), 2 na żółto (do oceny),
+  3 na czerwono (do usunięcia), 0 czyści decyzję. F2 otwiera pole tytułu.
+  W tabeli klawisze 0–3 dotyczą zaznaczonych wierszy. Na pełnym ekranie
+  dotyczą oglądanego pliku. W widoku „Bez decyzji” użyj cyfr, aby przejść
+  do następnego pliku. Oceny zapisują się w indeksie.
+• „Do usunięcia” jest tylko oznaczeniem. Nic nie jest usuwane z dysków.
+  Program pomija odrzucone przy automatycznym skracaniu i łączeniu.
+  Pełne kopiowanie ma własny zakres. Aby usunąć plik samodzielnie, sprawdź
+  jego ścieżkę i wybierz „Pokaż oryginał w Eksploratorze”.
+
+ODTWARZACZ
+
+• Dwuklik obrazu lub F otwiera pełny ekran. Porusz myszą, aby przywrócić
+  sterowanie. Esc, dwuklik albo F pozwalają wrócić. Spacja wstrzymuje
+  i wznawia, M wycisza odtwarzacz. Strzałki zmieniają plik, Shift i strzałka
+  przesuwają odtwarzanie o 5 s. Przycisk 1× zmienia prędkość w szerszym panelu.
+• W trybie „Oryginał” miętowe odcinki pod suwakiem wskazują fragmenty
+  z aktualnego skrótu. „Porównaj ujęcia” znajduje się w menu ⋮ pliku.
+• W „Pliki i lokalizacja” kliknij ikonę folderu obok oryginału lub skrótu.
+
+RĘCZNA EDYCJA UJĘĆ
+
+• Wybierz film i kliknij „Edytuj ujęcia”. Potrzebny jest podłączony oryginał.
+  Jeśli jest skrót, zobaczysz jego zachowane fragmenty. Bez skrótu możesz
+  zacząć od pustej osi. Program wczyta klatki kluczowe i miniatury w tle.
+• Przeciągnij myszą po wolnym obszarze, aby dodać ujęcie. Przesuwaj środek
+  lub krawędzie wybranego fragmentu. Kliknięcie na osi ustawia odtwarzanie.
+  Klawisze I oraz O ustawiają początek i koniec nowego ujęcia. Del usuwa
+  zaznaczenie z montażu, Ctrl+Z cofa zmianę. Zachodzące na siebie odcinki
+  i sąsiednie fragmenty łączą się. Koniec i początek są dopasowane do
+  klatek kluczowych, żeby uniknąć ponownego kodowania. Nie każdy materiał
+  da się przyciąć do żądanego czasu. Rozmiar wyniku jest orientacyjny.
+• Po pierwszym montażu kliknij „Zapisz nowy skrót”. Jeśli wrócisz do tego
+  samego źródła, zobaczysz zapisane ujęcia i wyciszenia. Przy zamykaniu
+  edytora z niezapisanymi poprawkami możesz wrócić do pracy lub je odrzucić.
+• „Zastąp poprzedni skrót” zapisuje nową wersję w miejscu poprzedniej.
+  Przed zamianą program sprawdza nowy film i zgodność poprzedniego pliku
+  z indeksem. Po udanej zamianie nie zostaje druga wersja.
+• „Zapisz jako nowy…” pozwala zostawić obie wersje. Możesz też wpisać
+  w edytorze inną nazwę pliku lub folder. Wówczas zapis dotyczy nowej
+  ścieżki. „Przywróć ścieżkę” wraca do poprzedniego pliku. Przy ponownej
+  edycji zmiana samego tytułu zachowuje dotychczasową nazwę pliku.
+  W indeksie i przy kolejnym łączeniu program używa ostatniego skrótu.
+  Wcześniejsza wersja zapisana osobno pozostaje w swoim folderze.
+• Aby zapisać tylko pełne oryginały, użyj „Kopiuj…” i sprawdź zakres.
+  Po zapisie przez 6 sekund zobaczysz przycisk „Otwórz folder”.
+• Edycja dotyczy jednego filmu. Po poprawkach połącz wybrane gotowe skróty.
+  Wcześniejszy film zbiorczy nie aktualizuje się sam. Wyciszenie odtwarzacza
+  nie modyfikuje audio w pliku.
+
+JEDEN FOLDER NA WYPRAWĘ
+
+1. Przeciągnij folder z filmami do okna lub użyj „Dodaj folder”. Program
+   skanuje również podfoldery. Skan zapisuje informacje w indeksie. Nie tworzy
+   kopii. Duże pliki są czytane w całości. „Wznów skan” uruchamia przerwane
+   skany. Nie odłączaj dysków podczas pracy.
+2. Po lewej wybierz źródło. „Ostatni skan” pokazuje ostatni ukończony skan.
+   Wiersz w tabeli pokazuje plik i jego folder. Najedź na wiersz, aby zobaczyć
+   pełną ścieżkę. Podczas przeglądania różnych dysków te same dane są liczone
+   raz. Plik może być widoczny w kilku źródłach. Rozwiń „Pliki i lokalizacja”.
+   Dla kopii i skrótów liczy się pierwsza wyprawa, w której wykryto materiał.
+3. W menu ⋮ folderu kliknij „Zmień nazwę wyprawy…”. Nazwa dotyczy całego dodanego folderu. Dwie
+   różne wyprawy dodawaj osobno i nadaj im różne nazwy. W razie zmiany nazwy
+   możesz też przenieść zarejestrowane kopie i skróty po kontroli ich zawartości.
+4. Zdjęcia i filmy są w głównej tabeli. SRT, M4A, LRV, THM i inne dodatki
+   widać po wybraniu „Pomocnicze”. Ctrl+F otwiera wyszukiwanie, Esc zamyka.
+   F5 odświeża widok. Aby dodać nowe pliki na dysku, zeskanuj folder ponownie.
+5. Przy zwykłym kopiowaniu wybierz widoczne pliki lub zaznaczone
+   wiersze. Użyj Ctrl lub Shift do zaznaczenia kilku wierszy. Sprawdź liczbę
+   przed zatwierdzeniem. Przy jednym zaznaczonym wierszu domyślne są widoczne.
+   „Kopiuj…” zapisuje pełne kopie wybranych typów, także zdjęcia do ręcznej
+   selekcji. Dodatkowo można włączyć kopiowanie plików powiązanych.
+
+PRZYKŁAD UKŁADU NA DYSKU DOCELOWYM
+
+Letnia wyprawa\2024-05-02\CAM_0001_SELECT_abc123456789.mp4
+Letnia wyprawa\2024-05-03\CAM_0002_SELECT_def123456789.mp4
+Letnia wyprawa\2024-05-03\DJI_20240503121010_0001_D.JPG
+Letnia wyprawa\Do sprawdzenia\plik_bez_daty.jpg
+Letnia wyprawa\Połączone filmy\2024-05-02 Letnia wyprawa.mp4
+
+Data pochodzi z metadanych aparatu, bez przeliczania stref. W razie braku
+program próbuje nazw DJI_, IMG_, VID_ i PXL_. Data folderu nie ma znaczenia.
+Sprawdź, czy zegar kamery był ustawiony poprawnie.
+
+SKRÓTY I PODGLĄD
+
+„Automatyczne skróty…” zapisuje po jednym MP4 z wybranymi momentami każdego filmu.
+Liczba ujęć zależy od długości filmu. Domyślna długość ujęcia to około 8 sekund.
+Limit można zmienić. Program ocenia ostrość, jasność, ruch i różnorodność.
+Może przeoczyć ważną scenę. Domyślnie pomija filmy krótsze niż 10 sekund
+i nagrania z zapisanym skrótem. Do analizy może wykorzystać LRV lub LRF.
+W razie braku analizuje oryginał. Cięcia wypadają na klatkach kluczowych.
+
+Kliknij „Gotowe skróty” po lewej. Przyciskami w podglądzie przełączaj oryginał
+i skrót. Strzałki w lewo i prawo zmieniają film. Spacja wstrzymuje lub wznawia.
+F powiększa widok, Esc wraca. Możesz wyłączyć odtwarzanie kolejnych skrótów.
+Ikona strzałki otwiera plik w systemie. „Porównaj ujęcia” pokazuje obie wersje
+obok siebie, bez dźwięku, z możliwością podejrzenia kilku sekund obok cięcia.
+Do porównania podłącz oba dyski.
+
+JEDEN FILM Z CAŁEJ WYPRAWY
+
+Otwórz „Gotowe skróty”. Zaznacz pliki w pierwszej kolumnie, następnie kliknij
+„Połącz skróty”. Liczą się widoczne skróty zaznaczone ptaszkiem. Zdjęcia
+i pliki pomocnicze zostają osobno. Kolejność wyznaczają dzień, godzina
+z metadanych MP4 lub nazwy DJI i nazwa pliku. Filmy bez daty trafiają na koniec.
+Domyślne miejsce zapisu to podfolder „Połączone filmy” w folderze wyprawy.
+Plik zbiorczy obejmuje także różne dni z jednego folderu. Program nie nadpisze
+istniejącego pliku o takiej samej nazwie. Film zbiorczy jest osobnym eksportem.
+Zmiana nazwy wyprawy nie przenosi go automatycznie.
+
+W widoku „Połączone filmy” ostrzeżenie wskazuje, że po połączeniu
+zmieniła się zawartość co najmniej jednego skrótu. Najedź na pozycję,
+żeby zobaczyć nazwy źródeł. Aby odświeżyć montaż, połącz skróty ponownie.
+Filmów utworzonych do wersji 1.7 nie da się tak porównać, bo indeks
+nie zawierał informacji o ich składzie.
+
+EKSPORT WIDEO
+
+Domyślnie zgodne skróty łączą się w MP4 bez ponownego kodowania obrazu.
+Przy różnych parametrach program pokaże propozycję dopasowania w tym samym
+oknie. Możesz zmienić parametry albo anulować operację. Kodowanie rozpoczyna
+się po kliknięciu „Dopasuj i połącz”. Dla zgodnych skrótów można zaznaczyć
+„Konwertuj przy łączeniu” na czas jednego eksportu.
+
+Ustawienia / Eksport wideo zapamiętują profil konwersji. Przycisk „Parametry…”
+zmienia profil wyłącznie dla bieżącego połączenia. Wybierz MP4, MOV lub MKV,
+H.264 lub H.265, rozdzielczość, liczbę klatek, jakość albo własny bitrate.
+Domyślna rozdzielczość i liczba klatek pochodzą z pierwszego skrótu.
+Program zachowuje proporcje obrazu, w razie potrzeby dodaje czarne pasy.
+Jeśli któryś film ma dźwięk, wynik używa AAC stereo 48 kHz. Fragmenty bez
+ścieżki audio zostaną uzupełnione ciszą. Konwersja jest stratna i trwa
+dłużej. Podana wielkość jest szacunkiem. Wynik jest sprawdzany przed zapisem.
+
+Tryb automatyczny próbuje uruchomić NVIDIA NVENC. Jeśli nie można otworzyć
+kodera, użyje procesora. Wymuszony NVENC wymaga obsługiwanej karty
+i sterownika. Przy problemach wybierz „Procesor”.
+
+Konwersja dotyczy łączenia gotowych skrótów z jednej wyprawy. Pojedyncze
+skróty nadal są zapisywane jako MP4 z obsługiwanych MP4, M4V i MOV z H.264
+lub H.265 i opcjonalną pojedynczą ścieżką AAC. Konwersja nie obsługuje
+obrotu w metadanych ani obrazu BT.2020. Osobne nagrania M4A, napisy, GPS
+i telemetria pozostają osobno. Pełne kopie zachowują oryginalny plik.
+
+RESET I BEZPIECZEŃSTWO
+
+Menu ⋮ zawiera historię, CSV, sprawdzanie archiwum, zmianę archiwum i reset.
+„Reset indeksu…” wymaga potwierdzenia. Najpierw tworzy kopię bazy
+w _SYSTEM\Przed_resetem. Czyści źródła, opisy wypraw, decyzje, zlecenia kopii i historię.
+Zostawia filmy, zdjęcia oraz informacje do rozpoznania zachowanych wyników
+po ponownym skanie. Wpis w indeksie nie jest kopią. Skrót zawiera tylko
+wybrane momenty. „Sprawdź archiwum” weryfikuje zarejestrowane pełne kopie
+i pojedyncze skróty. Osobne eksporty zbiorcze sprawdzane są podczas tworzenia.
+Przed usunięciem jakichkolwiek źródeł obejrzyj wyniki. Zachowaj osobną kopię
+ważnych materiałów. Nie usuwaj _SYSTEM. Kopie bazy nie zawierają filmów.
+W razie awarii może pozostać plik .rubick-….part.
+
+Testy kodu i interfejsu przeprowadzono w środowisku Linux. Nie uruchamiano
+tej wersji bezpośrednio w Windows ani na Twoich dyskach.

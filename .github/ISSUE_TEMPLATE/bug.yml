@@ -1,0 +1,31 @@
+name: Błąd / Bug report
+description: Opisz problem i jak go odtworzyć. / Describe how to reproduce a problem.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Usuń prywatne ścieżki i dane. / Remove private paths and personal information."
+  - type: input
+    id: version
+    attributes:
+      label: Wersja programu i systemu / App and Windows version
+      placeholder: RUBICK Media 2.0.0, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Kroki / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Wynik oczekiwany i rzeczywisty / Expected and actual result
+    validations:
+      required: true
+  - type: input
+    id: media
+    attributes:
+      label: Format nagrania / Media details
+      placeholder: MP4, H.264, AAC, 1920 × 1080, 25 fps

@@ -1,0 +1,56 @@
+RUBICK Media 2.0.0  •  Copyright (C) 2026 DamianPPD
+Kod i dokumentacja / Code and documentation: GPL-3.0-or-later.
+Bez gwarancji / No warranty. See LICENSE and THIRD_PARTY.md.
+The Windows setup downloads dependencies directly to your device.
+The notes below describe the installed application.
+
+RUBICK Media uses the following separately supplied components.
+
+CPython 3.13.12 x64 embeddable distribution, including SQLite
+See runtime/LICENSE.txt and https://www.python.org/downloads/release/python-31312/
+The runtime path file has been configured to include ../src.
+
+Qt, Qt for Python (PySide6-Essentials), Shiboken6 6.10.2
+Copyright The Qt Company Ltd and other contributors.
+The dynamically loaded Qt libraries, plug-ins and bindings are supplied
+under the GNU Lesser General Public License version 3. See LGPL-3 and GPL-3.
+The separate DLLs and PYD modules may be replaced by compatible versions.
+Modification for personal use and reverse engineering to debug modifications
+are permitted. The application source is included in src.
+Sources for the corresponding versions are available from the Qt Project
+https://download.qt.io/archive/qt/6.10/6.10.2/submodules/
+https://pypi.org/project/PySide6/6.10.2/
+https://code.qt.io/cgit/pyside/pyside-setup.git/tag/?h=v6.10.2
+https://code.qt.io/cgit/qt/qtbase.git/tag/?h=v6.10.2
+Binary distributions used are the win_amd64 wheels for 6.10.2 at
+https://pypi.org/project/PySide6-Essentials/6.10.2/
+https://pypi.org/project/shiboken6/6.10.2/
+Microsoft Visual C++ runtime DLLs are supplied as included with CPython
+and Shiboken, subject to their own terms.
+
+ExifTool by Phil Harvey 13.71 (Windows 64-bit standalone distribution)
+https://exiftool.org/  •  https://sourceforge.net/projects/exiftool/files/
+The executable has been renamed from exiftool(-k).exe to exiftool.exe
+according to its README. See exiftool/exiftool_files/LICENSE and the
+bundled Strawberry Perl licenses. The application invokes it as a separate
+process for metadata extraction.
+
+Video component added in 1.1
+PyAV 16.1.0, Copyright original committers, BSD license.
+See runtime/av-16.1.0.dist-info/licenses and https://github.com/PyAV-Org/PyAV/tree/v16.1.0
+Original binary distribution https://pypi.org/project/av/16.1.0/
+The av and av.libs folders contain unmodified dynamic modules from the
+cp313-win_amd64 wheel, including FFmpeg libraries and their dependencies.
+FFmpeg https://ffmpeg.org/ • https://ffmpeg.org/releases/
+Build scripts and library sources https://github.com/PyAV-Org/pyav-ffmpeg
+See also GPL-2, GPL-3, LGPL-2.1, LGPL-3 in this directory.
+
+RUBICK Media 1.2 includes selected Qt Multimedia, Qt Network and image
+format components from PySide6 Essentials and Addons 6.10.2, under the
+same Qt terms above. https://pypi.org/project/PySide6-Addons/6.10.2/
+The playback plugin uses separate dynamically linked FFmpeg 7.1 libraries
+from the Qt distribution (LGPL 2.1 or later). See LGPL-2.1, LGPL-3,
+https://ffmpeg.org/releases/ and https://code.qt.io/cgit/qt/qtmultimedia.git/
+
+RUBICK Media 1.3 adds Qt SVG from PySide6 Essentials 6.10.2.
+The Qt terms and replacement information above apply to this module as well.
